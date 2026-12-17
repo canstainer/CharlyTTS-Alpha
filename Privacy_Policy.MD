@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** November 9, 2026
+**Last updated:** December 17, 2026
 
 ## Introduction
 
@@ -58,6 +58,7 @@ Depending on the platforms the user connects:
 * Basic account information (such as channel ID, channel name, or username).
 * Information required to detect active livestreams.
 * Live chat messages from the user's own channel, to read them aloud, moderate them and show them in the user's overlays.
+* Ko-fi payment notices, if the streamer connects Ko-fi (see "Ko-fi (Optional)").
 * User preferences and application settings stored locally.
 
 The application only requests the permissions required for its features.
@@ -103,6 +104,7 @@ Depending on the features enabled by the user, CharlyTTS communicates with these
 * Kick
 * TikTok (reading live chat)
 * Discord (optional voice and notification features)
+* Ko-fi (optional donation alerts)
 * Apple iTunes Search and Deezer (Song Request: the artist and song name are looked up in their public catalogs to warn the streamer about commercial music; no user information is sent)
 
 * An AI moderation provider chosen by the user (only in versions that offer this optional feature, and only if the user turns it on): chat messages are sent directly from the user's computer to that provider for moderation. The developer does not proxy, inspect or store these requests.
@@ -113,6 +115,18 @@ These services are governed by their own privacy policies.
 
 Discord features do not use an OAuth consent flow. The streamer manually provides their own Discord bot token, created and authorized by themselves through Discord's Developer Portal. This token is used only for the optional voice/TTS and notification features the streamer explicitly enables, and is stored locally like any other credential.
 
+### Ko-fi (Optional)
+
+If the streamer connects Ko-fi, Ko-fi sends a notice of each payment to a server operated by the developer (hosted on Cloudflare), which passes it to the application on the streamer's computer.
+
+* The server keeps only what the application needs: the supporter's name, the amount and currency, the type of payment, the membership tier and the message, if it is public.
+* Email addresses, shipping addresses and the text of private messages are discarded on arrival and are not stored.
+* The content of each notice is deleted from the server as soon as the application confirms it was received. If the application is closed, the notice waits on the server for about 7 days (at most 8) and is then deleted automatically. After delivery, only the notice's identifier is kept for that same period, to avoid duplicates.
+* The server also keeps a hash of the streamer's Ko-fi verification token, to check that notices are genuine.
+* Disconnecting Ko-fi inside CharlyTTS, while connected to the internet, deletes everything the server holds for that streamer.
+
+Payments are handled entirely by Ko-fi. CharlyTTS never receives card or bank details. This server does not receive any YouTube information.
+
 ---
 
 ## Deleting Your Data
@@ -120,7 +134,7 @@ Discord features do not use an OAuth consent flow. The streamer manually provide
 * Data stored on the user's computer can be deleted by removing the application and its data folder.
 * Song Request video information is deleted automatically after 30 days.
 * Google access can be revoked at any time from [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions).
-* The developer does not keep user data on its servers. For any question or request about data, contact the developer at the address below; requests are answered within 7 days.
+* The developer does not keep user data on its servers, except for the temporary Ko-fi information described in "Ko-fi (Optional)". For any question or request about data, contact the developer at the address below; requests are answered within 7 days.
 
 ---
 
