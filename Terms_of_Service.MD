@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last updated:** November 9, 2026
+**Last updated:** December 24, 2026
 
 ## Acceptance of Terms
 
@@ -22,7 +22,7 @@ The Application uses YouTube API Services. By using the YouTube features of the 
 
 ## Eligibility and Account Responsibility
 
-* The user must comply with the Terms of Service of each third-party platform they connect (YouTube/Google, Twitch, Kick, TikTok, Discord, and any AI provider used for moderation).
+* The user must comply with the Terms of Service of each third-party platform they connect (YouTube/Google, Twitch, Kick, TikTok, and Discord).
 * The user is solely responsible for the credentials, tokens, and API keys they configure inside the Application, and for any activity performed through their own connected accounts.
 * The Application does not create or manage accounts on third-party platforms on the user's behalf; it only connects to accounts the user already owns and explicitly authorizes.
 
@@ -48,7 +48,7 @@ The user agrees not to:
 
 ## Third-Party Services
 
-The Application communicates directly with third-party platforms (YouTube/Google, Twitch, Kick, TikTok, Discord, and optionally an AI moderation provider selected by the user). Each of these services is governed by its own terms and policies, which the user is responsible for reviewing and accepting separately. The developer of CharlyTTS does not control and is not responsible for the availability, content, or policies of these third-party services.
+The Application communicates directly with third-party platforms (YouTube/Google, Twitch, Kick, TikTok, and Discord). Each of these services is governed by its own terms and policies, which the user is responsible for reviewing and accepting separately. The developer of CharlyTTS does not control and is not responsible for the availability, content, or policies of these third-party services.
 
 ---
 
