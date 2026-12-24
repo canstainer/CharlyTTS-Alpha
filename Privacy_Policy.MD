@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** December 17, 2026
+**Last updated:** December 24, 2026
 
 ## Introduction
 
@@ -106,8 +106,6 @@ Depending on the features enabled by the user, CharlyTTS communicates with these
 * Discord (optional voice and notification features)
 * Ko-fi (optional donation alerts)
 * Apple iTunes Search and Deezer (Song Request: the artist and song name are looked up in their public catalogs to warn the streamer about commercial music; no user information is sent)
-
-* An AI moderation provider chosen by the user (only in versions that offer this optional feature, and only if the user turns it on): chat messages are sent directly from the user's computer to that provider for moderation. The developer does not proxy, inspect or store these requests.
 
 These services are governed by their own privacy policies.
 
